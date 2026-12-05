@@ -915,3 +915,5 @@
 {"ts_utc": "2026-12-04T10:13:34+00:00", "task": "resolver_solana", "new_resolutions": 0, "tg_delivered": 0}
 {"ts_utc": "2026-12-04T20:42:08+00:00", "task": "scan_solana", "universe": 52, "survivors": 1, "signals_emitted": 0, "tg_delivered": 0}
 {"ts_utc": "2026-12-04T20:42:08+00:00", "task": "resolver_solana", "new_resolutions": 0, "tg_delivered": 0}
+{"ts_utc": "2026-12-05T07:30:29+00:00", "task": "scan_solana", "universe": 45, "survivors": 1, "signals_emitted": 0, "tg_delivered": 0}
+{"ts_utc": "2026-12-05T07:30:29+00:00", "task": "resolver_solana", "new_resolutions": 0, "tg_delivered": 0}

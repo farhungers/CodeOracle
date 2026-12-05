@@ -1,2 +1,3 @@
 {"ts_utc": "2026-12-03T18:02:23+00:00", "chain": "solana", "token_addr": "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump", "liq_usd": 57379.36, "vol_24h_usd": 2230136.95, "holder_count": 1000, "top10_pct": 0.2033645576768894, "dev_wallet_pct": null}
 {"ts_utc": "2026-12-04T20:41:46+00:00", "chain": "solana", "token_addr": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump", "liq_usd": 123756.13, "vol_24h_usd": 645504.62, "holder_count": 1000, "top10_pct": 0.05386251172330493, "dev_wallet_pct": null}
+{"ts_utc": "2026-12-05T07:30:13+00:00", "chain": "solana", "token_addr": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump", "liq_usd": 87434.06, "vol_24h_usd": 276937.74, "holder_count": 1000, "top10_pct": 0.1593309322128971, "dev_wallet_pct": null}
