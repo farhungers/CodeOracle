@@ -585,3 +585,4 @@
 {"sent_ts_utc": "2026-12-06T01:37:51+00:00", "signal_id": "E1V2-SOL-20261206T013735Z-xmas", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
 {"sent_ts_utc": "2026-12-09T11:05:41+00:00", "signal_id": "E1V2-SOL-20261206T013735Z-xmas:resolution:EXPIRED", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
 {"sent_ts_utc": "2026-12-22T02:03:53+00:00", "signal_id": "E1V2-SOL-20261222T020331Z-banthropic", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
+{"sent_ts_utc": "2026-12-22T11:23:49+00:00", "signal_id": "E1V2-SOL-20261222T020331Z-banthropic:resolution:SL", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
