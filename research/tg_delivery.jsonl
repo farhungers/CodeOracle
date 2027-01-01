@@ -596,3 +596,5 @@
 {"sent_ts_utc": "2026-12-28T18:54:57+00:00", "signal_id": "E1V2-SOL-20261227T151608Z-zoge:resolution:SL", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
 {"sent_ts_utc": "2026-12-29T02:54:49+00:00", "signal_id": "E1V2-SOL-20261229T025434Z-pct", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
 {"sent_ts_utc": "2026-12-29T12:19:54+00:00", "signal_id": "E1V2-SOL-20261229T025434Z-pct:resolution:SL", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
+{"sent_ts_utc": "2027-01-01T01:20:56+00:00", "signal_id": "E1e-SOL-20270101T012038Z-zoge", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
+{"sent_ts_utc": "2027-01-01T01:20:56+00:00", "signal_id": "E1V2-SOL-20270101T012038Z-zoge", "chat_id": "", "message_id": null, "mode": "SHADOW", "ok": false, "error": "no_chat_id", "dry_run": false}
